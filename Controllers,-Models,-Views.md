@@ -88,6 +88,35 @@ class Router {
 	}
 }
 ```
+Передача параметров при использовании ЧПУ
+
+не чпу
+```
+http://php-practice.loc/news/?id=324&category=sport -> $_GET
+$_GET['id']
+$_GET['category']
+```
+ЧПУ
+```http://php-practice.loc/news/sport/234```
+
+Маршрут
+```php
+...
+'news/([a-z]+)/([0-9]+)' => 'news/view/$1/$2',
+...
+```
+
+```php
+$string = "01-03-2020"; 
+
+$pattern = "/([0-9]{2})-([0-9]{2})-([0-9]{4})/"; 
+
+$replacement = ' Год ${3}, месяц ${2}, день ${1}'; 
+
+echo preg_replace($pattern, $replacement, $string);
+
+// Год 2020, месяц 03, день 01
+```
 ```/config/routes.php```
 ```php
 <?php 
