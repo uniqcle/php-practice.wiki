@@ -10,3 +10,11 @@ Front Controller выполняет следующее
   - Подключение файла с классом контроллера. 
   - Передача управление контроллеру. Например, ```newsController```
   - Выполнение разных действий ```actionList```, ```actionView()```, ```actionArchiveList()```
+- Использование роутов, кот. содержатся в отдельном файле. 
+
+```php 
+news/list -> news/list
+news/archive -> news/archiveList
+```
+
+В роуте каждой строки запроса соответствует путь к экшену. **nameController/actionName**
