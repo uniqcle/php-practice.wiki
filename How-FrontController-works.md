@@ -34,8 +34,13 @@ var_dump($matches);
 
 ```preg_replace($pattern, $repl, $subj)``` Выполняет поиск и замену по регулярному выражению
 ```php
-$string = 'April 15, 2003';
-$pattern = '/(\w+) (\d+), (\d+)/i';
-$replacement = '${1}1,$3';
+$string = "01-03-2020"; 
+
+$pattern = "/([0-9]{2})-([0-9]{2})-([0-9]{4})/"; 
+
+$replacement = ' Год ${3}, месяц ${2}, день ${1}'; 
+
 echo preg_replace($pattern, $replacement, $string);
+
+// Год 2020, месяц 03, день 01
 ```
