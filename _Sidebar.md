@@ -8,4 +8,6 @@
 </details>
 
 
-
+<details> 
+<summary> SHOP </summary> 
+</details>
