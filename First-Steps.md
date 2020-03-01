@@ -17,4 +17,6 @@ news/list -> news/list
 news/archive -> news/archiveList
 ```
 
-В роуте каждой строки запроса соответствует путь к экшену. **nameController/actionName**
+В роуте каждой строки запроса соответствует путь к экшену. **nameController/action**
+
+Запрос ```.com/news/archive``` -> ```FrontController-Router``` -> Роутс ```news/archive``` -> NewsController ```actionArchiveList()```
