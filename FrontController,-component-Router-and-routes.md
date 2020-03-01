@@ -72,47 +72,42 @@ class Router {
 
 	public function run(){  // принимает управление от FrontController
 
-		// Получить строку запроса
-		$url = $this->getURI(); 
+	// Получить строку запроса
+	$url = $this->getURI(); 
 
-		// Проверить наличие такого запроса в routes.php
-		foreach($this->routes as $uriPattern => $path){
-			// Сравниваем $uriPattern и $path
-			if(preg_match("~$uriPattern~", $url)){
-				
-				// Если есть совпадения, определить какой контроллер
-				// и action обработает запрос
-				$segments = explode('/', $path); 
+	// Проверить наличие такого запроса в routes.php
+	foreach($this->routes as $uriPattern => $path){
+		// Сравниваем $uriPattern и $path
+		if(preg_match("~$uriPattern~", $url)){
+			
+			// Если есть совпадения, определить какой контроллер
+			// и action обработает запрос
+			$segments = explode('/', $path); 
 
-				$controllerName = array_shift($segments).'Controller'; 
+			$controllerName = array_shift($segments).'Controller'; 
 
-				$controllerName = ucfirst($controllerName); 
+			$controllerName = ucfirst($controllerName); 
 
-				$actionName = 'action'.ucfirst(array_shift($segments)); 
+			$actionName = 'action'.ucfirst(array_shift($segments)); 
 
-				// Подключить файл класса контроллера
-				$controllerFile = ROOT.'/controllers/'.$controllerName.'.php'; 
-				 
-				if(file_exists($controllerFile)){
-					include_once($controllerFile);
+			// Подключить файл класса контроллера
+			$controllerFile = ROOT.'/controllers/'.$controllerName.'.php'; 
+			 
+			if(file_exists($controllerFile)){
+				include_once($controllerFile);
 
-					// Создать объект, вызвать метод
-					$controllerObj = new $controllerName; 
-					$result = $controllerObj->$actionName(); 
+				// Создать объект, вызвать метод
+				$controllerObj = new $controllerName; 
+				$result = $controllerObj->$actionName(); 
 
-					if($result != null){
-						break; 
-					}
+				if($result != null){
+					break; 
 				}
-
 			}
+
 		}
+	}
 
-		
-
-		
-
-		
 	}
 }
 ```
