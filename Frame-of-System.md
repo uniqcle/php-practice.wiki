@@ -1,4 +1,4 @@
-### Цикл работы
+## Цикл работы
 Запрос ```.com/news/``` -> ```Front Controller```
 
 Front Controller выполняет следующее
@@ -20,3 +20,5 @@ news/archive -> news/archiveList
 В роуте каждой строки запроса соответствует путь к экшену. **nameController/action**
 
 Запрос ```.com/news/archive``` -> ```FrontController-Router``` -> Роутс ```news/archive``` -> NewsController ```actionArchiveList()```
+
+- Из контроллера обращаемся к модели. Из модели получаем данные. Далее можно обратиться к представлению. Оно организует визуализацию. 
