@@ -1,3 +1,6 @@
+<details> 
+<summary> Структура папок </summary> 
+
 ```
 - index.php
 - .htaccess
@@ -17,3 +20,7 @@
 
 - views
 ```
+
+</details>
+
+
