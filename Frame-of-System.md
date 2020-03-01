@@ -1,4 +1,3 @@
-## Цикл работы
 Запрос ```.com/news/``` -> ```Front Controller```
 
 Front Controller выполняет следующее
