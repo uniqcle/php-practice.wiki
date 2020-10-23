@@ -10,9 +10,9 @@
 <details> 
 <summary> Basics </summary> 
 
-- [Composer](https://github.com/uniqcle/php-practice/wiki/Composer)
+- [Variables](https://github.com/uniqcle/php-practice/wiki/Variables)
+- [Files/Directories](https://github.com/uniqcle/php-practice/wiki/Files-Directories)
 - [Functions](https://github.com/uniqcle/php-practice/wiki/Functions)
-- [Files-Directories](https://github.com/uniqcle/php-practice/wiki/Files-Directories)
 
 </details>
 
