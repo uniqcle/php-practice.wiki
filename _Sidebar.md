@@ -1,4 +1,11 @@
 <details> 
+<summary> Basics </summary> 
+
+- [Variables](https://github.com/uniqcle/php-practice/wiki/Variables)
+
+</details>
+
+<details> 
 <summary> MVC </summary> 
 
 - [How FrontController works](https://github.com/uniqcle/php-practice/wiki/How-FrontController-works)
