@@ -23,8 +23,8 @@
 - [Examples Of Classes](https://github.com/uniqcle/php-practice/wiki/Examples-Of-Classes)
 - [Inheritance](https://github.com/uniqcle/php-practice/wiki/Inheritance)
 - [Interfaces](https://github.com/uniqcle/php-practice/wiki/Interfaces)
-- (Namespaces)[https://github.com/uniqcle/php-practice/wiki/Namespaces)
-- (Autoload)[https://github.com/codedokode/pasta/blob/master/php/autoload.md)
+- [Namespaces](https://github.com/uniqcle/php-practice/wiki/Namespaces)
+- [Autoload](https://github.com/codedokode/pasta/blob/master/php/autoload.md)
 
 </details>
 
