@@ -1,0 +1,62 @@
+## Установка локально в папку с сайтом
+
+4 команды, которые необходимо выполнить по отдельности. Находимся в рабочем каталоге
+```php
+# Скачивает установщик
+php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+
+# Валидирует скаченный установщик      
+php -r "if (hash_file('sha384', 'composer-setup.php') === '48e3236262b34d30969dca3c37281b3b4bbe3221bda826ac6a9a62d6444cdb0dcd0615698a5cbe587c3f0fe57a54d8f5') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"  
+
+# Запускает установщик
+php composer-setup.php
+
+# Удаляет установщик
+php -r "unlink('composer-setup.php');"
+```
+
+## Установка глобально  
+```php
+/usr/local/bin/composer # Переходим в папку
+
+# и скачиваем сюда
+```
+
+
+## Установка пакетов  
+
+```http://image.intervention.io/```
+
+```php
+php composer.phar require intervention/image  # Composer установки пакет intervention
+apt-get install php-imagick                   # Устанавливаем, если нет пакета imagick
+php7.2-mbstring                               # Дополнительно еще можно поставить
+service php7.2-fpm reload                     # Перезапускаем службу php-fpm
+
+/*
+ удалось решить проблему Can't write image data to path. На стороне виртуальной машины я добавил пользователя www-user в группу vagrant: sudo usermod -aG vagrant www-user Затем выключил / включил виртуальную машину и заработало.
+*/ 
+
+```
+Папку ```Vendors``` лучше исключить из Git'a. Добавить в .gitignore
+
+## Установка через Dockerfile
+```php
+...
+#устанавливаем php расширения
+RUN apt-get install -y \
+    php-pdo php-pdo-mysql \
+    php-mysql          \
+    php-mbstring php-tokenizer \
+    php-xml php-simplexml php-zip \
+    php-opcache php-iconv php-intl \
+    php-json php-gd php-ctype php-oauth \
+    php-apcu php-imagick php-xdebug \
+    php-memcached php-ftp php-imap \
+    php-curl iputils-ping
+
+RUN curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
+...
+```
+
+* [Подробная инструкция устновки Composer](http://deepark.ru/post_16_Composer.html)
