@@ -1,0 +1,1 @@
+* [Logging in PHP](https://snipp.ru/php/log)
