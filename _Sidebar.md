@@ -1,7 +1,30 @@
 <details> 
+<summary> Web Environment</summary> 
+
+- [Composer](https://github.com/uniqcle/php-practice/wiki/Composer)
+- [Libraries](https://github.com/uniqcle/php-practice/wiki/Libraries)
+- [Debug](https://github.com/uniqcle/php-practice/wiki/Debug)
+
+</details>
+
+<details> 
 <summary> Basics </summary> 
 
-- [Variables](https://github.com/uniqcle/php-practice/wiki/Variables)
+- [Composer](https://github.com/uniqcle/php-practice/wiki/Composer)
+- [Functions](https://github.com/uniqcle/php-practice/wiki/Functions)
+- [Files-Directories](https://github.com/uniqcle/php-practice/wiki/Files-Directories)
+
+</details>
+
+<details> 
+<summary> Object Oriented PHP</summary> 
+
+- [Class Definition](https://github.com/uniqcle/php-practice/wiki/Class-Definition)
+- [Examples Of Classes](https://github.com/uniqcle/php-practice/wiki/Examples-Of-Classes)
+- [Inheritance](https://github.com/uniqcle/php-practice/wiki/Inheritance)
+- [Interfaces](https://github.com/uniqcle/php-practice/wiki/Interfaces)
+- (Namespaces)[https://github.com/uniqcle/php-practice/wiki/Namespaces)
+- (Autoload)[https://github.com/codedokode/pasta/blob/master/php/autoload.md)
 
 </details>
 
