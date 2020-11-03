@@ -7,6 +7,7 @@
   * [math operations](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#math-operations)
   * [string operations](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#string-operations)
   * [logic operations](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#logic-operations)
+* [Operators](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#operators)
 
 ## Variables
 
