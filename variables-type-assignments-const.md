@@ -1,6 +1,7 @@
 * [variables](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#variables)
 * [type assignment](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#type-assignment)
 * [ref variables](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#ref-variables)
+* [const](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#const)
 
 ## Variables 
 ```php
