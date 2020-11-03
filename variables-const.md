@@ -1,4 +1,4 @@
-### Variables 
+## variables 
 ```php
 //Целое число
 $x = 2147; 
@@ -39,7 +39,7 @@ $obj = null;
 /* Array, Objects, Resources, Callable */
 ```
 
-### Type Assignment
+## Type Assignment
 
 ```php
 //Проверяет существует ли переменная
@@ -69,7 +69,7 @@ is_numeric($d); //является хоть к-л числом. Int, double
 unset($x);
 ```
 
-### Ref Variables
+## Ref Variables
 
 ```php
 # Жесткие ссылки
@@ -85,7 +85,7 @@ echo $$b;
 #Ссылки на объекты
 ```
 
-### const
+## const
 
 ```php
 __LINE__ 	Текущий номер строки в файле.
