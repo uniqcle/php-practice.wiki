@@ -39,7 +39,7 @@ $obj = null;
 /* Array, Objects, Resources, Callable */
 ```
 
-## Type Assignment
+### Type Assignment
 
 ```php
 //Проверяет существует ли переменная
