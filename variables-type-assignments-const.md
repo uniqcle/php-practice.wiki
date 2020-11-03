@@ -4,7 +4,8 @@
   * [ref variables](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#ref-variables)
   * [const](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#const)
 * [Operations](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#operations)
-  * 
+  * [math operations](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#math-operations)
+
 ## Variables
 
 ### Variables Intro
