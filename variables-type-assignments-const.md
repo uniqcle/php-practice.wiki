@@ -12,6 +12,7 @@
   * [```for```](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#for)
   * [```while```](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#while)
   * [```swhitch/case```](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#switch-case)
+  * [```foreach```](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#foreach)
 
 ## Variables
 
