@@ -10,9 +10,12 @@
 <details> 
 <summary> Basics </summary> 
 
-- [Variables](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#type-assignment)
-- [Files/Directories](https://github.com/uniqcle/php-practice/wiki/Files-Directories)
-- [Functions](https://github.com/uniqcle/php-practice/wiki/Functions)
+- [variables](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#variables)
+- [operations](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#operations)
+- [operators](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#operators)
+- [arrays()](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#arrays-arrays-)
+- [files/directories](https://github.com/uniqcle/php-practice/wiki/Files-Directories)
+- [functions](https://github.com/uniqcle/php-practice/wiki/Functions)
 
 </details>
 
