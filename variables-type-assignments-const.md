@@ -1,3 +1,6 @@
+* [variables](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#variables)
+
+
 ## Variables 
 ```php
 //Целое число
