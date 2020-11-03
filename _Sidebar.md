@@ -10,7 +10,7 @@
 <details> 
 <summary> Basics </summary> 
 
-- [Variables](https://github.com/uniqcle/php-practice/wiki/Variables)
+- [Variables](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#type-assignment)
 - [Files/Directories](https://github.com/uniqcle/php-practice/wiki/Files-Directories)
 - [Functions](https://github.com/uniqcle/php-practice/wiki/Functions)
 
