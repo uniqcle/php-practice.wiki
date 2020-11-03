@@ -10,6 +10,7 @@
 * [Operators](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#operators)
   * [```if/else```](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#if-else)
   * [```for```](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#for)
+  * [```while```](https://github.com/uniqcle/php-practice/wiki/variables-type-assignments-const#while)
 
 ## Variables
 
