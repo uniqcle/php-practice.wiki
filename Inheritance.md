@@ -280,6 +280,39 @@ echo $base->first() . PHP_EOL;
 
 </details>
 
+```php
+//notebookProduct
+class NotebookProduct extends Product
+{
+
+    public $cpu;
+
+    public function __construct($name, $price, $cpu)
+    {
+        parent::__construct($name, $price);
+        $this->cpu = $cpu;
+    }
+...
+}
+```
+
+```php
+// Product
+class Product
+{
+
+    public $name;
+    public $price;
+
+    public function __construct($name, $price)
+    {
+        $this->name = $name;
+        $this->price = $price;
+    }
+...
+}
+```
+
 ## Class Animal, Dog, Cat, Tiger
 
 <details> 
@@ -355,38 +388,6 @@ echo $tiger->eat($skuns);
 
 </details>
 
-```php
-//notebookProduct
-class NotebookProduct extends Product
-{
-
-    public $cpu;
-
-    public function __construct($name, $price, $cpu)
-    {
-        parent::__construct($name, $price);
-        $this->cpu = $cpu;
-    }
-...
-}
-```
-
-```php
-// Product
-class Product
-{
-
-    public $name;
-    public $price;
-
-    public function __construct($name, $price)
-    {
-        $this->name = $name;
-        $this->price = $price;
-    }
-...
-}
-```
 
 ## Class Parser, Exchanger, Loader
 
