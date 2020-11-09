@@ -26,7 +26,7 @@ mv composer.phar /usr/local/bin/composer/composer.phar
 alias composer='/usr/local/bin/composer/composer.phar'
 composer --version
 
-# Инициализуем проект в рабочей папке. Заполняем данные
+# Инициализуем проект в рабочей папке, напр. local (будет располагаться vendors, json). Заполняем данные
 composer init
 
 # Устанавливаем пакеты. Появляется папка ```vendor```
