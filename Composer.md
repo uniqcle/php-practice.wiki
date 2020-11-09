@@ -25,6 +25,12 @@ curl -sS https://getcomposer.org/installer | php
 mv composer.phar /usr/local/bin/composer/composer.phar
 alias composer='/usr/local/bin/composer/composer.phar'
 composer --version
+
+# Инициализуем проект в рабочей папке. Заполняем данные
+composer init
+
+# Устанавливаем пакеты. Появляется папка ```vendor```
+composer require intervention/image
 ```
 
 ## Установка пакетов  
