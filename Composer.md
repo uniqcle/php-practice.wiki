@@ -17,11 +17,15 @@ php -r "unlink('composer-setup.php');"
 
 ## Установка глобально  
 ```php
-/usr/local/bin/composer # Переходим в папку
+# Переходим в папку
+/usr/local/bin/composer 
 
 # и скачиваем сюда
+curl -sS https://getcomposer.org/installer | php
+mv composer.phar /usr/local/bin/composer/composer.phar
+alias composer='/usr/local/bin/composer/composer.phar'
+composer --version
 ```
-
 
 ## Установка пакетов  
 
