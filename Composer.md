@@ -31,6 +31,9 @@ composer init
 
 # Устанавливаем пакеты. Появляется папка ```vendor```
 composer require intervention/image
+
+# В Битриксе в init добавляем
+require_once($_SERVER['DOCUMENT_ROOT'] . '/local/vendor/autoload.php');
 ```
 
 ## Установка пакетов  
