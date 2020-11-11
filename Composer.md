@@ -94,6 +94,7 @@ class Test
     }
 }
 ```
+> Запускаем php composer.phar dump-autoload
 
 > Также не забываем подключить автозагрузчик в init.php
 
