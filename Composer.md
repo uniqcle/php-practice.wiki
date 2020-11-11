@@ -42,6 +42,80 @@ if(file_exists( $_SERVER['DOCUMENT_ROOT'] . '/local/vendor/autoload.php' )){
 }
 ```
 
+<details>
+
+<summary> Подключаем свои классы в Битрикс через автозагрузку  composer </summary>
+
+> Создаем свои классы в папке local/php_interface/skillbox/class/
+
+```php
+namespace Skillbox;
+
+class Catalog
+{
+    public function test(){
+        echo 'test catalog';
+    }
+}
+```
+```php
+namespace Skillbox;
+
+
+class Test
+{
+    public function test(){
+        echo 'test test';
+    }
+}
+```
+
+> В разделе ```"autoload"``` прописываем
+
+```
+{
+    "name": "uniqcle/uniqcle",
+    "description": "description",
+    "license": "free",
+    "authors": [
+        {
+            "name": "Anuchkin Andrey",
+            "email": "uniqcle@yandex.ru"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+      "monolog/monolog": "1.23."
+    },
+    "autoload": {
+        "psr-4": {
+            "Skillbox\\": "../local/php_interface/skillbox/class/" // относительно composer.phar
+        }
+    }
+}
+```
+
+> Также не забываем подключить автозагрузчик в init.php
+
+```php
+if(file_exists( $_SERVER['DOCUMENT_ROOT'] . '/local/vendor/autoload.php' )){
+    require_once( $_SERVER['DOCUMENT_ROOT'] . '/local/vendor/autoload.php' );
+}
+```
+
+> Вызов в коде
+
+```php
+$catalog = new \Skillbox\Catalog();
+$catalog->test();
+
+$test = new \Skillbox\Test();
+$test->test();
+```
+
+</details>
+
+
 ## Установка пакетов  
 
 ```http://image.intervention.io/```
