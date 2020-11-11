@@ -1,6 +1,7 @@
 [```DesignPatternsPHP```](https://designpatternsphp.readthedocs.io/ru/latest/README.html)
 
-## Singleton
+<details>
+<summary> Singleton </summary>
 
 > Позволяет содержать только один экземпляр объекта в приложении, которое будет обрабатывать все обращения, запрещая создавать новый экземпляр.
 
@@ -66,4 +67,5 @@ var_dump($item1);
 var_dump($item2);
 ```
 
+</details>
 
