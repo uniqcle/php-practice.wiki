@@ -32,6 +32,10 @@ composer init
 # Устанавливаем пакеты. Появляется папка ```vendor```
 composer require intervention/image
 
+# или в секции require прописываем, например и нажимаем install
+"symfony/var-dumper": "v4.1.0",
+"monolog/monolog": "1.23."
+
 # В Битриксе в init добавляем
 require_once($_SERVER['DOCUMENT_ROOT'] . '/local/vendor/autoload.php');
 ```
