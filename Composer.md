@@ -154,3 +154,4 @@ RUN curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local
 ```
 
 * [Подробная инструкция устновки Composer](http://deepark.ru/post_16_Composer.html)
+* [Руководство по использованию Composer для начинающих](https://itchief.ru/php/composer-for-beginners)
