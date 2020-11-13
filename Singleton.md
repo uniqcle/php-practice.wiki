@@ -13,6 +13,8 @@
     }
 ```
 
+### Basic Template
+
 ```local/php_interface/oop/Singleton/Singleton.php```
 
 ```php
@@ -62,4 +64,52 @@ var_dump($item1);
 var_dump($item2);
 ```
  
+<details>
+<summary> Реализация паттерна Singleton </summary>
+
+```lib\Singleton\FileSave.php```
+
+```php
+namespace Uniqcle\OOP\Singleton;
+
+class FileSave
+{
+    private $filePath;
+
+    private static $_instance; // объект указанного класса
+
+    private function __construct(){
+        $this->filePath = md5(microtime()).'.txt';
+    }
+
+    public static function getInstance() : FileSave {
+
+        if (self::$_instance === null) {
+            self::$_instance = new static();
+        }
+        return self::$_instance;
+    }
+
+    public function save(){
+        $content = "text";
+        if(file_exists($_SERVER['DOCUMENT_ROOT']. '/logs/'. $this->filePath)){
+            $content = file_get_contents($_SERVER['DOCUMENT_ROOT']. '/logs/'. $this->filePath ). $content;
+        }
+
+        file_put_contents( $_SERVER['DOCUMENT_ROOT']. '/logs/'. $this->filePath, $content);
+    }
+
+    private function __clone(){}
+    private function __wakeup(){}
+}
+```
+
+```php
+use \Uniqcle\OOP\Singleton\FileSave;
+...
+$file = FileSave::getInstance();
+$file->save();
+```
+
+</details>
 
