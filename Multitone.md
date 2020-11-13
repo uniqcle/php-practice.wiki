@@ -20,6 +20,13 @@ class FileSave
         return self::$_instance[$str];
     }
 
+    public static function removeInstance($instanceName)
+    {
+        if (array_key_exists($instanceName, static::$instances)) {
+            unset(static::$_instance[$instanceName]);
+        }
+    }
+
     public function save(){
         $content = "text";
         if(file_exists($_SERVER['DOCUMENT_ROOT']. '/logs/'. $this->filePath)){
