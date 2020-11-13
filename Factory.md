@@ -1,4 +1,4 @@
-* [Static Factory]()
+* [Static Factory](https://github.com/uniqcle/php-practice/wiki/Factory#static-factory)
 * [Factory Method](https://github.com/uniqcle/php-practice/wiki/Factory#factory-method)
 
 ## Static Factory
