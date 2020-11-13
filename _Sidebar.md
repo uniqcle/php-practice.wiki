@@ -28,6 +28,7 @@
 
 - [Resources]()
 - [Singleton](https://github.com/uniqcle/php-practice/wiki/Singleton)
+- [Multitone](https://github.com/uniqcle/php-practice/wiki/Multitone)
 
 </details>
 
