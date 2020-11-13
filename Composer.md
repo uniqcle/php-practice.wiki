@@ -1,4 +1,4 @@
-## Установка локально в папку с сайтом
+## Installing Locally
 
 4 команды, которые необходимо выполнить по отдельности. Находимся в рабочем каталоге
 ```php
@@ -15,7 +15,8 @@ php composer-setup.php
 php -r "unlink('composer-setup.php');"
 ```
 
-## Установка глобально  
+## Installing Globally
+
 ```php
 # Переходим в папку
 /usr/local/bin/composer 
