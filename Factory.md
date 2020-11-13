@@ -1,5 +1,5 @@
 * [Static Factory]()
-* [Factory Method]()
+* [Factory Method](https://github.com/uniqcle/php-practice/wiki/Factory#factory-method)
 
 ## Static Factory
 
