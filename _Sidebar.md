@@ -34,7 +34,8 @@
 <details> 
 <summary> Design Patterns </summary> 
 
-- [Singleton](https://github.com/uniqcle/php-practice/wiki/Patterns)
+- [Resources]()
+- [Singleton](https://github.com/uniqcle/php-practice/wiki/Singleton)
 
 </details>
 
