@@ -709,3 +709,210 @@ echo $student2->getName() . PHP_EOL;
 ```
 
 </details>
+
+## Class StringHelper
+
+ 
+<details> 
+<summary> Обычные функции засунутые в класс </summary> 
+
+```php
+namespace lesson02\example3\demo03;
+
+class StringHelper
+{
+    public static function toUppercase($string)
+    {
+        return mb_strtoupper($string, 'utf-8');
+    }
+
+    public static function toLowercase($string)
+    {
+        return mb_strtolower($string, 'utf-8');
+    }
+}
+
+echo StringHelper::toUppercase('Vasya') . PHP_EOL; // VASYA
+echo StringHelper::toLowercase('Vasya') . PHP_EOL; // vasya
+```
+
+</details>
+
+
+<details> 
+<summary> Создаем Объект </summary> 
+
+```php
+namespace lesson02\example3\demo03;
+
+class StringHelper
+{
+
+	private $string; 
+
+	public function __construct($string){
+		$this->string = $string; 
+	}
+
+    public function toUppercase($string)
+    {
+        return mb_strtoupper($string, 'utf-8');
+    }
+
+    public function toLowercase($string)
+    {
+        return mb_strtolower($string, 'utf-8');
+    }
+}
+
+echo $helper = new StringHelper('Вася'); 
+```
+
+</details>
+
+## Class Discount
+
+<details> 
+<summary> static </summary> 
+
+```php
+class Discount
+{
+    public static function calcCost($cost)
+    {
+        if ($cost >= 1000) {
+            return $cost * 0.95;
+        } else {
+            return $cost;
+        }
+    }
+}
+
+echo Discount::calcCost(850) . PHP_EOL;
+echo Discount::calcCost(1100) . PHP_EOL;
+```
+
+</details>
+
+<details> 
+<summary> not static, object </summary> 
+
+```php
+namespace lesson02\example3\demo05;
+
+class Discount
+{
+    public function calcCost($cost)
+    {
+        if ($cost >= 1000) {
+            return $cost * 0.95;
+        } else {
+            return $cost;
+        }
+    }
+}
+
+$discount = new Discount();
+
+echo $discount->calcCost(850) . PHP_EOL;
+echo $discount->calcCost(1100) . PHP_EOL;
+```
+
+</details>
+
+<details> 
+<summary> object, with settings </summary> 
+
+Используем 2 объекта с разными параметрами скидок. В то время как в статической ф-ии все жестко зашито. 
+
+```php
+class Discount
+{
+    public $limit;
+    public $percent;
+
+    public function calcCost($cost)
+    {
+        if ($cost >= $this->limit) {
+            return $cost * (1 - $this->percent / 100);
+        } else {
+            return $cost;
+        }
+    }
+}
+
+$discount1 = new Discount();
+$discount1->limit = 1000;
+$discount1->percent = 5;
+
+$discount2 = new Discount();
+$discount2->limit = 2000;
+$discount2->percent = 7;
+
+echo $discount1->calcCost(1200) . PHP_EOL;
+echo $discount2->calcCost(1200) . PHP_EOL;
+```
+или так
+```php
+class Discount
+{
+    private $limit;
+    private $percent;
+
+    public function __construct($limit, $percent)
+    {
+        $this->limit = $limit;
+        $this->percent = $percent;
+    }
+
+    public function calcCost($cost)
+    {
+        if ($cost >= $this->limit) {
+            return $cost * (1 - $this->percent / 100);
+        } else {
+            return $cost;
+        }
+    }
+}
+
+$discount1 = new Discount(1000, 5);
+$discount2 = new Discount(2000, 7);
+
+echo $discount1->calcCost(1200) . PHP_EOL;
+echo $discount2->calcCost(1200) . PHP_EOL;
+
+###################################
+//По цепочке передаем расчитанную скидку...
+$cost1 = $discount1->calcCost(1200);
+echo $discount2->calcCost($cost1) . PHP_EOL;
+
+echo $discount2->calcCost($discount1->calcCost(1200)) . PHP_EOL;
+```
+
+</details>
+
+<details> 
+<summary> anonymous function </summary> 
+
+процедурный стиль
+```php
+function createDiscount($limit, $percent)
+{
+    return function ($cost) use ($limit, $percent)
+    {
+        if ($cost >= $limit) {
+            return $cost * (1 - $percent / 100);
+        } else {
+            return $cost;
+        }
+    };
+}
+
+$discount1 = createDiscount(1000, 5);
+$discount2 = createDiscount(2000, 7);
+
+echo $discount1(1200) . PHP_EOL;
+echo $discount2(1200) . PHP_EOL;
+```
+
+</details>
