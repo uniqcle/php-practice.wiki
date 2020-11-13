@@ -20,7 +20,7 @@
 </details>
 
 <details> 
-<summary> Object Oriented PHP</summary> 
+<summary> Object Oriented Programming. Basics </summary> 
 
 - [Class Definition](https://github.com/uniqcle/php-practice/wiki/Class-Definition)
 - [Examples Of Classes](https://github.com/uniqcle/php-practice/wiki/Examples-Of-Classes)
@@ -28,7 +28,13 @@
 - [Interfaces](https://github.com/uniqcle/php-practice/wiki/Interfaces)
 - [Namespaces](https://github.com/uniqcle/php-practice/wiki/Namespaces)
 - [Autoload](https://github.com/codedokode/pasta/blob/master/php/autoload.md)
-- [Patterns](https://github.com/uniqcle/php-practice/wiki/Patterns)
+
+</details>
+
+<details> 
+<summary> Design Patterns </summary> 
+
+- [Singleton](https://github.com/uniqcle/php-practice/wiki/Patterns)
 
 </details>
 
