@@ -20,7 +20,7 @@
 </details>
 
 <details> 
-<summary> Object Oriented Programming. Basics </summary> 
+<summary> OOP. Basics </summary> 
 
 - [Class Definition](https://github.com/uniqcle/php-practice/wiki/Class-Definition)
 - [Examples Of Classes](https://github.com/uniqcle/php-practice/wiki/Examples-Of-Classes)
