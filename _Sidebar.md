@@ -1,5 +1,3 @@
-- [Debug](https://github.com/uniqcle/php-practice/wiki/Debug)
-
 <details> 
 <summary> Basics </summary> 
 
