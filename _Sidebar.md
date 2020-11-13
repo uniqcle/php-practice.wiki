@@ -1,11 +1,4 @@
-<details> 
-<summary> Web Environment</summary> 
-
-- [Composer](https://github.com/uniqcle/php-practice/wiki/Composer)
-- [Libraries](https://github.com/uniqcle/php-practice/wiki/Libraries)
 - [Debug](https://github.com/uniqcle/php-practice/wiki/Debug)
-
-</details>
 
 <details> 
 <summary> Basics </summary> 
