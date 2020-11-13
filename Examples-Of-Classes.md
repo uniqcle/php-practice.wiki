@@ -1,6 +1,4 @@
 - [Class Student, Class Repository](https://github.com/uniqcle/PHP/wiki/Examples-Of-Classes#class-student-class-repository)
-- [Class StringHelper](https://github.com/uniqcle/PHP/wiki/Examples-Of-Classes#class-stringhelper)
-- [Class Discount](https://github.com/uniqcle/php-practice/wiki/Examples-Of-Classes#class-discount)
 - [Class StaffService](https://github.com/uniqcle/php-practice/wiki/Examples-Of-Classes#class-staffservice)
 
 ## Class Student, Class Repository
