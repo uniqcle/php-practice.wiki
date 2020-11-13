@@ -17,6 +17,7 @@
 - [Examples Of Classes](https://github.com/uniqcle/php-practice/wiki/Examples-Of-Classes)
 - [Inheritance](https://github.com/uniqcle/php-practice/wiki/Inheritance)
 - [Interfaces](https://github.com/uniqcle/php-practice/wiki/Interfaces)
+- [Traits](https://github.com/uniqcle/php-practice/wiki/Traits)
 - [Namespaces](https://github.com/uniqcle/php-practice/wiki/Namespaces)
 - [Autoload](https://github.com/codedokode/pasta/blob/master/php/autoload.md)
 
