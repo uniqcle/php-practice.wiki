@@ -1,0 +1,3 @@
+* [Static Factory]()
+
+## Static Factory
