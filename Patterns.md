@@ -1,5 +1,7 @@
 [```DesignPatternsPHP```](https://designpatternsphp.readthedocs.io/ru/latest/README.html)
 
+https://refactoring.guru/ru/design-patterns/php
+
 <details>
 <summary> Singleton </summary>
 
