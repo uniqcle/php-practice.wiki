@@ -1,5 +1,6 @@
 * [Static Factory](https://github.com/uniqcle/php-practice/wiki/Factory#static-factory)
 * [Factory Method](https://github.com/uniqcle/php-practice/wiki/Factory#factory-method)
+* Abstract Factory
 
 ## Static Factory
 
@@ -67,3 +68,93 @@ class Factory extends FactoryAbstract{
 $factory = new Factory();
 $productA = $factory->create('A');
 ```
+
+<details>
+<summary> Простая реализация </summary>
+
+```php
+namespace Uniqcle\OOP\FactoryMethod;
+
+interface ISaveFactory
+{
+    public function createSaver() : ISave;
+}
+```
+```php
+namespace Uniqcle\OOP\FactoryMethod;
+// Создание объекта класса FileSave
+class FileSaveFactory implements ISaveFactory
+{
+    private $filepath;
+
+    public function __construct(string $filepath){
+        $this->filepath = $filepath;
+    }
+
+    public function createSaver(): ISave
+    {
+        return new FileSave($this->filepath);
+    }
+}
+```
+```php
+namespace Uniqcle\OOP\FactoryMethod;
+// Создание объекта класса ApiSave
+class ApiSaveFactory implements ISaveFactory
+{
+    public function __construct(){
+
+    }
+
+    public function createSaver(): ISave
+    {
+        return new ApiSave();
+    }
+}
+```
+```php
+namespace Uniqcle\OOP\FactoryMethod;
+
+
+class ApiSave implements ISave
+{
+    public function __construct(){
+
+    }
+
+    public function save($message){
+        return true;
+    }
+}
+```
+```php
+namespace Uniqcle\OOP\FactoryMethod;
+
+
+interface ISave
+{
+    public function save(string $message);
+}
+```
+```php
+namespace Uniqcle\OOP\FactoryMethod;
+
+
+class FileSave implements ISave
+{
+    private $filepath;
+
+    public function __construct($filepath){
+        $this->filepath = $filepath;
+    }
+
+    public function save(string $message){
+        file_put_contents($this->filepath, $message);
+    }
+
+}
+```
+
+</details>
+
+## Abstract Factory
